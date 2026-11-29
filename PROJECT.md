@@ -1,5 +1,7 @@
 ---
 name: pkg-client-box
+short: The small-jobs and photos box from Sandra's hub, as a package any site mounts.
+icon: check
 what: The "Small jobs" + "Add & update" + photos box from Sandra's hub on raymesh.com, as one package any site can mount. A client ticks, edits and writes into it from a phone, in English or Spanish.
 status: live
 group: saves_time
